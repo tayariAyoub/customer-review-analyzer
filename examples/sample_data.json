@@ -1,0 +1,18 @@
+[
+  {
+    "review_id": "R001",
+    "source": "Google",
+    "rating": 5,
+    "text": "Excellent service and friendly staff",
+    "sentiment_score": 2,
+    "responded": 1
+  },
+  {
+    "review_id": "R002",
+    "source": "Google",
+    "rating": 2,
+    "text": "Slow delivery and poor communication",
+    "sentiment_score": -2,
+    "responded": 0
+  }
+]
